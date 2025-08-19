@@ -115,14 +115,14 @@ These vulnerabilities exist because:
 
 ## Impact Assessment
 
-### Immediate Risks
+### Immediate Technical Risks
 
 - Sensitive file disclosure (/etc/passwd, /etc/shadow, configuration files)
 - Internal network service discovery and enumeration
 - Access to cloud metadata services (AWS, GCP, Azure)
 - System information enumeration and application source code exposure
 
-### Business Impact
+### Enterprise Business Impact
 
 - Data breaches of sensitive system and application data
 - Complete mapping of internal infrastructure
